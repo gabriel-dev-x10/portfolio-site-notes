@@ -57,7 +57,7 @@ There's an overall problem with maintaining the site as-is: There's a LOT of wha
 
 ### Big features
 
-- Add a public bulletin board for easier feedback/input from visitors; Something like [this user's](https://00s.atabook.org/)'s public guestbook could be a good study point. I'll probably need to pick up PHP and SQL skills for this to work out. There's a ton of talented people on here. I might add a reference point page for sites I like when I get to it.
+- Add a public bulletin board for easier feedback/input from visitors; Something like [this user's](https://00s.atabook.org/) public guestbook could be a good study point. I'll probably need to pick up PHP and SQL skills for this to work out. There's a ton of talented people on here. I might add a reference point page for sites I like when I get to it.
 - Videos and sounds.
 - Add background autoplaying videos for style points.
 - (Maybe) Add an "Entertain me" variation of the page, as opposed to a "Keep it sober" variant we're going to assum as this site's default as it currently is. Although I should note this now: The original vision I had for this might not make as much sense as when I was first making this page; I'm sure I could still do it, but if I want to pursue this, then I'd probably either make it limited to its own playground subpage, or just make it another Godot idea. - I actually recently learned that you can use keyboard inputs for HTML pages via JavaScript; I might make the website itself work like a videogame UI with its own music!
