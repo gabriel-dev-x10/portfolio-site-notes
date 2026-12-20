@@ -9,8 +9,3 @@ I don't quite remember how my methodology affects how the contributions show on 
 Last modified: 1795239783
 
 ---
-It seems that the way I'm doing this right now works perfectly for recording contributions this time around. I guess I'll just keep doing that this time. (I immediately ignored my own advice by editing the README file while still on main. This is going to take some getting used to.)
-
-Last modified: 1795240038
-
----
